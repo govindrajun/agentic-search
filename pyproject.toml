@@ -1,0 +1,35 @@
+[project]
+name = "agentic-search"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.11"
+
+dependencies = [
+    "beautifulsoup4>=4.14.3",
+    "black>=25.1.0",
+    "certifi>=2026.2.25",
+    "fastapi>=0.135.1",
+    "firecrawl-py>=4.19.0",
+    "isort>=6.0.1",
+    "jinja2>=3.1.6",
+    "langchain>=0.3.27",
+    "langchain-chroma>=1.1.0",
+    "langchain-classic>=1.0.0",
+    "langchain-community>=0.3.27",
+    "langchain-openai>=0.3.31",
+    "langchain-pinecone>=0.2.11",
+    "langchain-tavily>=0.2.17",
+    "langchainhub>=0.1.21",
+    "langsmith>=0.7.22",
+    "nltk>=3.9.3",
+    "openai>=2.29.0",
+    "pillow>=12.1.1",
+    "python-dotenv>=1.1.1",
+    "streamlit>=1.55.0",
+    "streamlit-chat>=0.1.1",
+    "tiktoken>=0.12.0",
+    "tqdm>=4.67.3",
+    "unstructured>=0.21.5",
+    "uvicorn>=0.42.0",
+]
